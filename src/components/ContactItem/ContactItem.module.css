@@ -1,0 +1,4 @@
+.item { display:flex; justify-content:space-between; align-items:center; padding:8px; border:1px solid #eee; border-radius:8px; }
+.name { font-weight:600; }
+.number { font-size:13px; color:#333; }
+.btn { background:#d9534f; color:white; border:none; padding:6px 10px; border-radius:6px; cursor:pointer; }
